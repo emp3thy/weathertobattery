@@ -61,6 +61,7 @@ Edit `config.yaml`:
 | `rates` | `cheap_start`, `cheap_end` | Your cheap-rate window (e.g. 23:30 to 05:30) |
 | `rates` | `cheap_pence_per_kwh`, `expensive_pence_per_kwh` | Tariff rates for savings calculation |
 | `dashboard` | `port` | Local dashboard port (default 8099) |
+| `dashboard` | `host` | Listen address (default 127.0.0.1; 0.0.0.0 serves the whole network) |
 
 ## Usage
 

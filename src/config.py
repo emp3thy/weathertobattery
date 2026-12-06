@@ -68,6 +68,7 @@ class RatesConfig:
 @dataclass
 class DashboardConfig:
     port: int
+    host: str = "127.0.0.1"
 
 
 @dataclass

@@ -10,4 +10,4 @@ config = load_config(PROJECT_ROOT / "config.yaml")
 app = create_app(PROJECT_ROOT / "data" / "battery.db", config)
 
 if __name__ == "__main__":
-    uvicorn.run(app, host="127.0.0.1", port=config.dashboard.port)
+    uvicorn.run(app, host=config.dashboard.host, port=config.dashboard.port)
