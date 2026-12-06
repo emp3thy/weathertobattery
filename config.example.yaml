@@ -24,3 +24,4 @@ rates:
   cheap_end: "05:30"
 dashboard:
   port: 8099
+  # host: 0.0.0.0  # serve on the home network
